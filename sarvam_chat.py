@@ -6,6 +6,8 @@ from pathlib import Path
 from sarvamai import SarvamAI
 
 
+import utils.transport
+import utils.session
 def load_local_key() -> None:
     """Expose the project's .env key to this process without another dependency."""
     if os.environ.get("SARVAM_API_KEY"):
